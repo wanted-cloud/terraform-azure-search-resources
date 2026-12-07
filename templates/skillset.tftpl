@@ -1,0 +1,10 @@
+${jsonencode({ for k, v in {
+  name              = name
+  description       = description
+  skills            = skills
+  cognitiveServices = cognitive_services
+  knowledgeStore    = knowledge_store
+  indexProjections  = index_projections
+  encryptionKey     = encryption_key
+  "@odata.etag"     = etag
+} : k => v if v != null })}

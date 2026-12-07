@@ -1,0 +1,1 @@
+${jsonencode({ for k, v in index : (k == "etag" ? "@odata.etag" : k) => v if v != null })}

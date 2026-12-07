@@ -7,7 +7,7 @@ terraform {
       version = "5.7.0"
     }
     restapi = {
-      source = "mastercard/restapi"
+      source  = "mastercard/restapi"
       version = "2.0.1"
     }
   }

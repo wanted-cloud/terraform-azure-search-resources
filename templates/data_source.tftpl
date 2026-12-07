@@ -1,0 +1,10 @@
+${jsonencode({ for k, v in {
+  name                        = name
+  description                 = description
+  type                        = type
+  credentials                 = credentials
+  container                   = container
+  dataChangeDetectionPolicy   = dataChangeDetectionPolicy
+  dataDeletionDetectionPolicy = dataDeletionDetectionPolicy
+  encryptionKey               = encryptionKey
+} : k => v if v != null })}
